@@ -162,7 +162,7 @@ services:
       context: .
       dockerfile: Dockerfile
     environment:
-      MONGO_URI: mongodb://root:${MONGO_PASSWORD}@mongodb:27017/feature-flag-manager?authSource=admin
+      MONGO_URI: ${MONGODB_KEY}
       JWT_SECRET: ${JWT_SECRET}
       JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET}
       GROQ_API_KEY: ${GROQ_API_KEY}
@@ -214,7 +214,7 @@ volumes:
 
 ```bash
 # Using mongosh through Atlas
-mongosh "mongodb+srv://ffm-app:PASSWORD@cluster.mongodb.net/feature-flag-manager"
+mongosh MONGODB_URI=your_mongodb_uri
 
 # Run seed
 npm run seed

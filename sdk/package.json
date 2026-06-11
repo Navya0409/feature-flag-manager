@@ -1,0 +1,15 @@
+{
+  "name": "@feature-flag-manager/sdk",
+  "version": "1.0.0",
+  "description": "Lightweight JavaScript SDK for Feature Flag Manager",
+  "main": "flagClient.js",
+  "type": "module",
+  "files": ["flagClient.js", "EXAMPLE.js"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/feature-flag-manager.git"
+  },
+  "keywords": ["feature-flags", "flags", "sdk", "javascript"],
+  "author": "",
+  "license": "MIT"
+}

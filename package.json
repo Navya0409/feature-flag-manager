@@ -1,0 +1,16 @@
+{
+  "name": "feature-flag-manager",
+  "version": "1.0.0",
+  "description": "Production-grade feature flag manager with AI impact analysis",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w server && npm run build -w client",
+    "start": "npm start -w server",
+    "seed": "npm run seed -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
